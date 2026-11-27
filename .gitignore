@@ -14,3 +14,4 @@
 *.bat text eol=crlf
 *.cmd text eol=crlf
 *.ps1 text eol=crlf
+*.vsconfig text eol=crlf
