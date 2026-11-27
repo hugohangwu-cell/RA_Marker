@@ -1,17 +1,38 @@
-# 自动检测文本文件，并统一以 LF 格式存储
-* text=auto eol=lf
+# ===== Unity 生成目录 =====
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/ProfilerCaptures/
 
-# 明确指定二进制文件，防止Git尝试转换
-*.png binary
-*.jpg binary
-*.jpeg binary
-*.gif binary
-*.fbx binary
-*.tga binary
-*.psd binary
+# ===== Visual Studio / Rider =====
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
 
-# Windows专属脚本保留CRLF，否则无法执行
-*.bat text eol=crlf
-*.cmd text eol=crlf
-*.ps1 text eol=crlf
-*.vsconfig text eol=crlf
+# ===== Unity 构建产物 =====
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
