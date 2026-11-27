@@ -1,0 +1,16 @@
+# 自动检测文本文件，并统一以 LF 格式存储
+* text=auto eol=lf
+
+# 明确指定二进制文件，防止Git尝试转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.fbx binary
+*.tga binary
+*.psd binary
+
+# Windows专属脚本保留CRLF，否则无法执行
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
